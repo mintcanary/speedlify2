@@ -1,0 +1,215 @@
+{
+  "url": "https://preparingforzombies.zmbi.uk/",
+  "name": "Preparing for Zombies",
+  "group": "websites",
+  "groupName": "Active websites",
+  "timestamp": 1796158520485,
+  "date": "2026-12-01T20:55:20.485Z",
+  "runId": "2026-12-01T20-54-30-386Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 37825,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://preparingforzombies.zmbi.uk/",
+    "finalUrl": "https://preparingforzombies.zmbi.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 809,
+      "lcp": 809,
+      "si": 809,
+      "tbt": 0,
+      "tti": 809,
+      "cls": 0.001,
+      "ttfb": 634,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 79,
+      "networkRtt": 0,
+      "networkServerLatency": 34.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 80.6,
+      "elementRenderDelay": 48.6
+    },
+    "weight": {
+      "total": 368502,
+      "requests": 11,
+      "mainDocument": 5422,
+      "byType": {
+        "total": {
+          "bytes": 368502,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 339722,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 15686,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 5968,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 5422,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 1393,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 311,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 189.6,
+      "byGroup": {
+        "other": 94.4,
+        "styleLayout": 52.2,
+        "scriptEvaluation": 24.8,
+        "parseHTML": 9.3,
+        "paintCompositeRender": 7.2,
+        "scriptParseCompile": 1.8
+      },
+      "bootupMs": 10.9,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 74,
+      "depth": 8,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 11
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 3913,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T20:55:28.335Z",
+      "runtimeMs": 5634.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 90.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8SP92D57S1ESG4C6Z7C0J0S"
+    },
+    "violations": 0,
+    "passes": 44,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
