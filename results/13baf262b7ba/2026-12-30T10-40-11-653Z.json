@@ -1,0 +1,234 @@
+{
+  "url": "https://gyam.smth.ooo/",
+  "name": "GYAM",
+  "group": "websites",
+  "groupName": "Active websites",
+  "timestamp": 1798627211653,
+  "date": "2026-12-30T10:40:11.653Z",
+  "runId": "2026-12-30T10-37-41-069Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 39498,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://gyam.smth.ooo/",
+    "finalUrl": "https://gyam.smth.ooo/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 780,
+      "lcp": 1598,
+      "si": 780,
+      "tbt": 27,
+      "tti": 1598,
+      "cls": 0,
+      "ttfb": 621,
+      "maxPotentialFid": 77,
+      "serverResponseTime": 20,
+      "networkRtt": 0,
+      "networkServerLatency": 20.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 21.8,
+      "resourceLoadDelay": 21,
+      "resourceLoadDuration": 47.6,
+      "elementRenderDelay": 14.4
+    },
+    "weight": {
+      "total": 169329,
+      "requests": 17,
+      "mainDocument": 10981,
+      "byType": {
+        "total": {
+          "bytes": 165286,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 107535,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 29896,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 13641,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 10981,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 3233,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 0,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 282.5,
+      "byGroup": {
+        "scriptEvaluation": 130.1,
+        "other": 106.6,
+        "scriptParseCompile": 20.3,
+        "styleLayout": 14.3,
+        "parseHTML": 6.7,
+        "paintCompositeRender": 4.4
+      },
+      "bootupMs": 79,
+      "longTasks": 1,
+      "longestTaskMs": 77
+    },
+    "dom": {
+      "elements": 16,
+      "depth": 7,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 29288,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 19442,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 7,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 5
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2941.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T10:40:26.167Z",
+      "runtimeMs": 6007.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 634,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 608.5,
+    "elementRenderDelay": 15.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nuxt",
+      "name": "Nuxt",
+      "icon": "Nuxt",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "nuxt",
+        "vue"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB38KK48HCW8Y9HKVR7KHRSP"
+    },
+    "violations": 1,
+    "passes": 26,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1 aria-label=\"Give Yourself A Medal\" class=\"logo\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
