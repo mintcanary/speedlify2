@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798713866791,
+  "timestamp": 1798801227087,
   "height": 500,
   "width": 250,
   "settledAt": 1875,
@@ -7,7 +7,7 @@
   "markers": {
     "ttfb": 1127,
     "fcp": 733,
-    "lcp": 1637
+    "lcp": 1632
   },
   "frames": [
     {
